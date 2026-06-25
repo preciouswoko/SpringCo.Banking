@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+
+# Logs (Serilog writes here)
+logs/
+*.log
+
+# Secrets — never commit real config
+appsettings.*.local.json
+*.env
+
+# OS noise
+.DS_Store
+Thumbs.db
